@@ -196,9 +196,9 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "surpresinha-da-lotofacil-como-funciona",
-    title: "Surpresinha da Lotofácil: o que é, como funciona e vale a pena usar",
+    title: "Surpresinha da Lotofácil aumenta a chance de ganhar? Como funciona",
     description:
-      "Entenda como funciona a Surpresinha da Lotofácil, se ela muda suas chances de ganhar e quando faz sentido deixar o sistema escolher os números por você.",
+      "Custa o mesmo que a aposta comum. Veja como funciona a Surpresinha da Lotofácil, se ela muda suas chances e quando vale a pena usar.",
     publishedAt: "2026-09-25",
     categoria: "Como jogar",
     sections: [

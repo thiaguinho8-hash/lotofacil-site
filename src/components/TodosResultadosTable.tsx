@@ -23,8 +23,12 @@ export default function TodosResultadosTable({
 
   const [ano, setAno] = useState("todos");
   const [busca, setBusca] = useState("");
+  const [quantidade, setQuantidade] = useState(resultados.length);
 
-  const filtrados = resultados.filter((r) => {
+  // Digitando um número de concurso, a busca vale para a lista inteira.
+  const janela = busca.trim() === "" ? resultados.slice(0, quantidade) : resultados;
+
+  const filtrados = janela.filter((r) => {
     const bateAno = ano === "todos" || extrairAno(r.dataApuracao) === ano;
     const bateBusca = busca.trim() === "" || String(r.numero).includes(busca.trim());
     return bateAno && bateBusca;
@@ -32,6 +36,23 @@ export default function TodosResultadosTable({
 
   return (
     <div>
+      <div className="mb-3 flex flex-wrap gap-2" role="group" aria-label="Quantidade de concursos">
+        {[10, 20, resultados.length].map((q) => (
+          <button
+            key={q}
+            type="button"
+            aria-pressed={quantidade === q}
+            onClick={() => setQuantidade(q)}
+            className={`rounded-lg border px-3 py-1.5 text-sm font-semibold transition-colors ${
+              quantidade === q
+                ? "border-forest bg-forest text-white"
+                : "border-gray-300 dark:border-gray-700"
+            }`}
+          >
+            Últimos {q}
+          </button>
+        ))}
+      </div>
       <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center">
         <label className="flex items-center gap-2 text-sm">
           Ano:

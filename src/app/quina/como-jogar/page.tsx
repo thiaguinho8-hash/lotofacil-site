@@ -4,9 +4,9 @@ import AffiliateButton from "@/components/AffiliateButton";
 import AdSlot from "@/components/AdSlot";
 
 export const metadata: Metadata = {
-  title: "Como jogar na Quina: regras, preço da aposta e como apostar",
+  title: "Como jogar na Quina: quantos números marcar e como ganhar",
   description:
-    "Entenda como jogar na Quina: quantos números escolher, quanto custa a aposta, faixas de premiação e onde apostar.",
+    "Marque de 5 a 15 números entre 01 e 80 e ganhe a partir de 2 acertos. Veja o passo a passo, os dias de sorteio e as faixas de prêmio da Quina.",
 };
 
 const FAIXAS = [
